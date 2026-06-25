@@ -1,0 +1,6 @@
+{
+  "name": "Myntra-Style Clothing Store",
+  "description": "A high-fidelity Myntra-like e-commerce fashion storefront featuring intuitive multi-level navigation, advanced faceted product filtering, an interactive shopping bag, and a multi-step secure checkout wizard with mock credit card / UPI validations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
